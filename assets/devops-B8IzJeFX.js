@@ -1,1 +1,0 @@
-import{j as e}from"./index-DTXKjq39.js";import{S as s}from"./StandaloneGameFrame-D5rd9eP8.js";import"./correct-answer-D6BzlMRP.js";const a="/sci-career/assets/index-CZ-shYiQ.html";function o(){return e.jsx(s,{className:"devops-game-frame",src:a,title:"DevOps Lab – من اللابتوب للمليون مستخدم"})}export{o as default};

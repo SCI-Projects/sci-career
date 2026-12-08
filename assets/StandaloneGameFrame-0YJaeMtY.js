@@ -1,0 +1,1 @@
+import{j as t}from"./index-DgCRR-zq.js";import{c,w as m}from"./correct-answer-D6BzlMRP.js";function S({src:r,className:o,title:n}){const a=r.includes("?")?"&":"?",e=new URLSearchParams({wrongDropSound:m,correctAnswerSound:c}),s=`${r}${a}${e}`;return t.jsx("iframe",{className:o,src:s,title:n})}export{S};
