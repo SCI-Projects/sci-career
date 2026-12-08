@@ -1,0 +1,1 @@
+import{j as e}from"./index-DTXKjq39.js";import{S as a}from"./StandaloneGameFrame-D5rd9eP8.js";import"./correct-answer-D6BzlMRP.js";const m="/sci-career/assets/index-C_Fqnz7G.html";function s(){return e.jsx(a,{className:"mobile-game-frame",src:m,title:"Mobile Performance Lab"})}export{s as default};
