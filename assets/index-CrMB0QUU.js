@@ -1,0 +1,1 @@
+import{j as e}from"./index-Du4lfq8q.js";import{S as a}from"./StandaloneGameFrame-egc5p6Zx.js";import"./correct-answer-D6BzlMRP.js";const r="/sci-career/assets/index-CIMfS-Kr.html";function n(){return e.jsx(a,{className:"backend-game-frame",src:r,title:"Backend Performance Lab"})}export{n as default};
