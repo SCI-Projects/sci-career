@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bosla — Redirecting…</title>
+    <script>
+      (function () {
+        var base = "/sci-career/";
+        var prefix = "/sci-career";
+        var l = window.location;
+        var origin = l.origin;
+
+        if (l.pathname !== prefix && l.pathname.indexOf(prefix + "/") !== 0) {
+          l.replace(origin + base);
+          return;
+        }
+
+        var route = l.pathname.slice(prefix.length) || "/";
+        var target = origin + base
+          + "?__gh_route=" + encodeURIComponent(route)
+          + "&__gh_search=" + encodeURIComponent(l.search || "")
+          + l.hash;
+        l.replace(target);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
