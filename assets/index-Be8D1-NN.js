@@ -1,0 +1,1 @@
+import{j as a}from"./index-BF0iNKnn.js";import{S as t}from"./StandaloneGameFrame-BZSd-U_1.js";import"./correct-answer-D6BzlMRP.js";const e="/sci-career/assets/index-DQ7tA4ET.html";function r(){return a.jsx(t,{className:"fullstack-game-frame",src:e,title:"Full-Stack Development Lab"})}export{r as default};

@@ -1,0 +1,1 @@
+import{j as e}from"./index-BF0iNKnn.js";import{S as r}from"./StandaloneGameFrame-BZSd-U_1.js";import"./correct-answer-D6BzlMRP.js";const t="/sci-career/assets/index-kbiGYW0I.html";function i(){return e.jsx(r,{className:"cybersecurity-game-frame",src:t,title:"Cybersecurity Lab"})}export{i as default};

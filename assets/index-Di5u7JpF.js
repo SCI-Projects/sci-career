@@ -1,0 +1,1 @@
+import{j as a}from"./index-BF0iNKnn.js";import{S as e}from"./StandaloneGameFrame-BZSd-U_1.js";import"./correct-answer-D6BzlMRP.js";const t="/sci-career/assets/index-gUiKfZOH.html";function m(){return a.jsx(e,{className:"data-science-game-frame",src:t,title:"Data Science Lab"})}export{m as default};
