@@ -1,1 +1,0 @@
-import{j as e}from"./index-BF0iNKnn.js";import{S as r}from"./StandaloneGameFrame-BZSd-U_1.js";import"./correct-answer-D6BzlMRP.js";const t="/sci-career/assets/index-4p_r1-kG.html";function m(){return e.jsx(r,{className:"frontend-game-frame",src:t,title:"Frontend Playground"})}export{m as default};

@@ -1,0 +1,1 @@
+import{j as a}from"./index-BEAEwPPw.js";import{S as e}from"./StandaloneGameFrame-ISJSq3eO.js";import"./correct-answer-D6BzlMRP.js";const r="/sci-career/assets/index-DlrGCf-o.html";function i(){return a.jsx(e,{className:"uiux-game-frame",src:r,title:"UI/UX Lab"})}export{i as default};

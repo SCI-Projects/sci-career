@@ -1,0 +1,1 @@
+import{j as e}from"./index-BEAEwPPw.js";import{S as a}from"./StandaloneGameFrame-ISJSq3eO.js";import"./correct-answer-D6BzlMRP.js";const n="/sci-career/assets/index-xlBfSGzZ.html";function m(){return e.jsx(a,{className:"data-engineering-game-frame",src:n,title:"Data Engineering Lab"})}export{m as default};
